@@ -279,10 +279,6 @@ svg {
   background: var(--cream);
 }
 
-.brand .bro {
-  color: var(--blue);
-}
-
 .site-nav {
   display: flex;
   gap: clamp(var(--space-3), 2.5vw, var(--space-6));
