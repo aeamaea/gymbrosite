@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- GymBro mark: simplified v2-1 barbell + done-check -->
+  <rect width="64" height="64" rx="14" fill="#f5eee2"/>
+  <!-- bar -->
+  <rect x="7" y="34" width="44" height="6" rx="3" fill="#0f172a"/>
+  <!-- outer plates (small) -->
+  <rect x="10" y="26" width="5" height="22" rx="2.5" fill="#2563eb"/>
+  <rect x="43" y="26" width="5" height="22" rx="2.5" fill="#2563eb"/>
+  <!-- inner plates (big) -->
+  <rect x="18" y="21" width="6" height="32" rx="3" fill="#2563eb"/>
+  <rect x="34" y="21" width="6" height="32" rx="3" fill="#2563eb"/>
+  <!-- done check -->
+  <path d="M44.5 12.5 L50 18 L57 7.5" fill="none" stroke="#16a34a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
