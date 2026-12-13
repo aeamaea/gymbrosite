@@ -693,6 +693,10 @@ svg {
   background: var(--legs);
 }
 
+.day-tag--custom {
+  background: #d55e00;
+}
+
 /* decorative week strip inside the overview card */
 .week-strip {
   display: grid;
