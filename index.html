@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GymBro — The no-nonsense workout log</title>
-  <meta name="description" content="GymBro is a local-first workout tracker for iPhone with customizable workout days, progress charts, and offline backups. No account, no cloud, no tracking — your data never leaves your phone.">
+  <meta name="description" content="GymBro is a local-first workout tracker for iPhone with customizable workout days, an activity calendar, progress charts, and offline backups. No account, no cloud, no tracking — your data never leaves your phone.">
   <meta name="theme-color" content="#f5eee2">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="assets/style.css">
@@ -44,8 +44,9 @@
           <h1 class="reveal d2">The <span class="hl">no-nonsense</span> workout log.</h1>
           <p class="tagline-sub reveal d3">
             Your data never leaves your phone. Build your own weekly workout
-            split, log sets in seconds, track PRs with progress charts, and run
-            the rest timer — no account, no cloud, no tracking.
+            split, log sets in seconds, see six months of training on one
+            calendar, track PRs with progress charts, and run the rest timer —
+            no account, no cloud, no tracking.
           </p>
           <div class="hero-cta reveal d4">
             <a class="btn-store" href="https://apps.apple.com/us/app/gymbro-lift-log/id6810224583" aria-label="Download GymBro on the App Store">
@@ -127,6 +128,41 @@
         <article class="card">
           <span class="icon-chip icon-chip--blue" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M8 12.5l2.5 2.5L16 9.5"/>
+            </svg>
+          </span>
+          <h3>Log a set in seconds</h3>
+          <p>
+            Tick a set and it's saved. Weight and reps carry over from your
+            last session, so a working set is one tap, and a PR is flagged the
+            moment it happens.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="icon-chip" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 19V5"/>
+              <path d="M6 11l6-6 6 6"/>
+            </svg>
+          </span>
+          <h3>What you start rises to the top</h3>
+          <p>
+            Begin with any exercise. The ones you start move to the top of the
+            workout, in the order you started them, so what you're doing stays
+            in reach, and one link brings the original plan back.
+          </p>
+          <div class="day-tags" aria-hidden="true">
+            <span class="day-tag day-tag--legs">Started 1st</span>
+            <span class="day-tag day-tag--pull">Started 2nd</span>
+            <span class="day-tag day-tag--push">Up next</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="icon-chip icon-chip--blue" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M18 8a6 6 0 0 0-12 0c0 7-2 8-3 9h18c-1-1-3-2-3-9"/>
               <path d="M10.3 21a2 2 0 0 0 3.4 0"/>
             </svg>
@@ -137,6 +173,31 @@
             notification tells you when the next set is due — delivered by your
             device, never over the network.
           </p>
+        </article>
+
+        <article class="card">
+          <span class="icon-chip" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="16" rx="2.5"/>
+              <path d="M8 3v4"/>
+              <path d="M16 3v4"/>
+              <path d="M3 10.5h18"/>
+            </svg>
+          </span>
+          <h3>Your week &amp; progress at a glance</h3>
+          <p>
+            A week overview with a six-month activity calendar, a workout grid,
+            and per-exercise top-weight bar charts with PR highlights keep your
+            training rhythm and progression visible without clutter.
+          </p>
+          <div class="activity-rows" aria-hidden="true">
+            <div class="activity-row">
+              <span class="a-4"></span><span></span><span class="a-2"></span><span></span><span class="a-1"></span><span></span><span class="a-4"></span><span></span><span class="a-3"></span><span></span><span class="a-1"></span><span></span><span class="a-4"></span>
+            </div>
+            <div class="activity-row">
+              <span class="a-4"></span><span></span><span class="a-2"></span><span></span><span class="a-1"></span><span></span><span class="a-4"></span><span></span><span class="a-2"></span><span></span><span class="a-1"></span><span class="a-today"></span><span class="a-4"></span>
+            </div>
+          </div>
         </article>
 
         <article class="card">
@@ -152,32 +213,6 @@
             lives in a local database on your iPhone, with built-in JSON export
             and import whenever you want a backup of your own.
           </p>
-        </article>
-
-        <article class="card">
-          <span class="icon-chip" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="5" width="18" height="16" rx="2.5"/>
-              <path d="M8 3v4"/>
-              <path d="M16 3v4"/>
-              <path d="M3 10.5h18"/>
-            </svg>
-          </span>
-          <h3>Your week &amp; progress at a glance</h3>
-          <p>
-            A clean week overview, workout grid, and per-exercise top-weight bar
-            charts with PR highlights keep your training rhythm and progression
-            visible without clutter.
-          </p>
-          <div class="week-strip" aria-hidden="true">
-            <span class="w-push"></span>
-            <span class="w-pull"></span>
-            <span class="w-legs"></span>
-            <span></span>
-            <span class="w-push"></span>
-            <span class="w-pull"></span>
-            <span class="w-legs"></span>
-          </div>
         </article>
       </div>
     </section>

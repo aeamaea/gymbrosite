@@ -610,7 +610,7 @@ svg {
    -------------------------------------------------------------------------- */
 .feature-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(14.5rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
   gap: var(--space-6);
 }
 
@@ -697,35 +697,50 @@ svg {
   background: #d55e00;
 }
 
-/* decorative week strip inside the overview card */
-.week-strip {
+/* decorative activity calendar inside the overview card: two rows of
+   thirteen weeks, the four greens of the calendar in the app */
+.activity-rows {
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
   gap: var(--space-1);
   margin-top: auto;
   padding-top: var(--space-2);
 }
 
-.week-strip span {
+.activity-rows .activity-row {
+  display: grid;
+  grid-template-columns: repeat(13, 1fr);
+  gap: var(--space-1);
+}
+
+.activity-rows span {
   height: 0.9rem;
-  border-radius: var(--radius-pill);
+  border-radius: 3px;
   border: 1.5px solid var(--surface-300);
   background: var(--surface-50);
 }
 
-.week-strip .w-push {
-  background: var(--push);
-  border-color: var(--push);
+.activity-rows .a-1 {
+  background: #c7e9d0;
+  border-color: #c7e9d0;
 }
 
-.week-strip .w-pull {
-  background: var(--pull);
-  border-color: var(--pull);
+.activity-rows .a-2 {
+  background: #8fd3a3;
+  border-color: #8fd3a3;
 }
 
-.week-strip .w-legs {
-  background: var(--legs);
-  border-color: var(--legs);
+.activity-rows .a-3 {
+  background: #4fb56f;
+  border-color: #4fb56f;
+}
+
+.activity-rows .a-4 {
+  background: #16a34a;
+  border-color: #16a34a;
+}
+
+.activity-rows .a-today {
+  border-color: var(--blue-deep);
 }
 
 /* --------------------------------------------------------------------------
